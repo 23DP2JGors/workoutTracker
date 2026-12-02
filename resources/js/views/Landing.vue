@@ -1326,10 +1326,10 @@ onBeforeUnmount(cleanupAnimations)
 
 .extra-heading {
     position: absolute;
-    top: 112px;
-    left: clamp(24px, 6vw, 96px);
+    top: clamp(112px, 11vh, 148px);
+    left: clamp(48px, 5vw, 80px);
     z-index: 4;
-    max-width: 620px;
+    max-width: clamp(560px, 36vw, 640px);
 }
 
 .extra-eyebrow {
@@ -2097,6 +2097,32 @@ onBeforeUnmount(cleanupAnimations)
 
 }
 
+@media (min-width: 1440px) {
+    .hero-container {
+        max-width: clamp(1280px, 82vw, 1440px);
+        grid-template-columns: minmax(0, 1.18fr) minmax(320px, min(27vw, 500px));
+        gap: clamp(40px, 3.8vw, 72px);
+        padding-inline: clamp(36px, 3.5vw, 56px);
+    }
+    .hero-content { max-width: clamp(760px, 42vw, 820px); }
+    .hero-eyebrow { margin-bottom: clamp(12px, 1vh, 16px); font-size: clamp(0.78rem, 0.04vw + 0.76rem, 0.86rem); }
+    .hero-title { font-size: clamp(3.2rem, 2.85vw, 4rem); }
+    .hero-subcopy { max-width: clamp(660px, 36vw, 740px); margin-top: clamp(16px, 1.4vh, 20px); font-size: clamp(1.125rem, 0.05vw + 1.1rem, 1.24rem); }
+    .hero-content > .hero-actions { margin-top: clamp(48px, 4vh, 58px); }
+    .hero-content > .hero-actions .hero-cta { min-width: 210px; height: 58px; min-height: 58px; padding-inline: 38px; font-size: 1.16rem; }
+    .mascot-stage { max-width: clamp(460px, 29vw, 520px); }
+    .mascot-image { width: 92%; max-height: min(66vh, 540px); }
+
+    .extra-heading { top: clamp(112px, 11vh, 148px); left: clamp(48px, 5vw, 80px); max-width: clamp(560px, 36vw, 640px); }
+    .extra-heading h2 { font-size: clamp(2rem, 1.45vw, 2.35rem); }
+    .extra-track { align-items: flex-end; gap: clamp(64px, 5vw, 96px); padding-top: clamp(156px, 17vh, 196px); padding-bottom: calc(var(--kinetic-h) + clamp(26px, 3vh, 38px)); }
+    .extra-station { flex-basis: clamp(560px, 36vw, 620px); min-height: clamp(280px, 30svh, 350px); grid-template-columns: clamp(112px, 7vw, 138px) minmax(0, 1fr); column-gap: clamp(24px, 2vw, 34px); padding-bottom: clamp(12px, 1.5svh, 18px); }
+    .extra-number { font-size: clamp(4.5rem, 5.2vw, 6.25rem); }
+    .extra-copy h3 { margin-bottom: clamp(10px, 1vh, 14px); font-size: clamp(1.75rem, 1.75vw, 2.35rem); }
+    .extra-copy p { max-width: clamp(340px, 21vw, 400px); margin-bottom: clamp(14px, 1.4vh, 18px); font-size: clamp(1rem, 0.04vw + 0.98rem, 1.08rem); }
+    .extra-drawing { max-width: min(100%, clamp(180px, 12vw, 210px)); max-height: clamp(145px, 17vh, 175px); margin-top: clamp(16px, 1.6vh, 22px); }
+    .kinetic-text { bottom: 2.5svh; }
+}
 @media (prefers-reduced-motion: reduce) {
     .primary-cta {
         transition: none;
